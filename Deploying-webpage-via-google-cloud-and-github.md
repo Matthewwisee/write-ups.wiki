@@ -28,6 +28,7 @@ sudo git clone <your-repo-url>.git
 
 ## install stuff
 ```bash 
+cd /var/www/<repo>
 sudo npm install
 ```
 
