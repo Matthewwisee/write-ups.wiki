@@ -1,13 +1,52 @@
+# Necessary Prereqs:
+
+## Create GC Instance
+ - N1 
+ - Shared core -> F1-micro
+ - allow http & https traffic
+ - add ssh key(s)
+
+## Installations 
+
+```bash 
+sudo apt install nodejs npm git nginx
+sudo npm install pm2 -g
+```
+
+## Start nginx
+
+```bash
+sudo systemctl start nginx
+sudo systemctl enable nginx
+```
+
+## Clone repo
+```bash
+cd /var/www # common location for hosting web apps
+sudo git clone <your-repo-url>.git
+```
+
+## install stuff
+```bash 
+sudo npm install
+```
+
+## other notes:
+
+- you will need to add your .env file to your server
+- restart nginx and/or pm2 after config changes
+
+
 # 1. Nginx Config
 
 ## Config file location
+
+- sudo nano /etc/nginx/sites-available/reverse-proxy
 ```
 /etc/nginx/sites-available/reverse-proxy
 ```
 
 ## Config content (working example)
-
-- sudo nano /etc/nginx/sites-available/reverse-proxy
 
 ```nginx
 server {
