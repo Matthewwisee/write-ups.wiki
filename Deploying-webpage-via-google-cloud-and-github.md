@@ -31,9 +31,9 @@ server {
 
 ## Symlink (required)
 
-```
+```bash
 sudo ln -s /etc/nginx/sites-available/reverse-proxy /etc/nginx/sites-enabled/reverse-proxy
-sudo rm /etc/nginx/sites-enabled/default   # optional cleanup
+sudo rm /etc/nginx/sites-enabled/default # optional cleanup
 ```
 
 ## Validate & reload
