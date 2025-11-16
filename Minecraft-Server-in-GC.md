@@ -106,3 +106,15 @@ sudo systemctl enable minecraft # creates symlink so it starts on reboot.
 sudo systemctl start minecraft
 ```
 
+# 6. Key file locations 
+/home/YOURUSERNAME/minecraft-server/
+ - minecraft server directory
+
+/home/YOURUSERNAME/minecraft-server/start.sh
+ - startup script (starts server inside screen session named mcserver)
+
+/etc/systemd/system/minecraft.service
+ - systemd service file
+ - tells systemd how to start and stop process
+
+
